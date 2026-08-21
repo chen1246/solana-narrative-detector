@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solana Narrative Detector — Hosted Tool</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; background: #fafafa; line-height: 1.6; }
+  h1 { border-bottom: 2px solid #9945ff; padding-bottom: .4rem; }
+  .badge { display: inline-block; background: #9945ff; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: .8rem; }
+  pre { background: #14161f; color: #e6e6e6; padding: 1rem; border-radius: 6px; overflow-x: auto; }
+  code { background: #eee; padding: 1px 5px; border-radius: 3px; }
+  a { color: #9945ff; }
+</style>
+</head>
+<body>
+<h1>Solana Narrative Detector <span class="badge">hosted tool</span></h1>
+<p>Detects <strong>emerging narratives and early signals</strong> in the Solana
+ecosystem and translates them into <strong>actionable build ideas</strong>.
+Refreshed fortnightly.</p>
+
+<h2>Data sources</h2>
+<ul>
+  <li><strong>Onchain:</strong> <a href="https://defillama.com">DefiLlama API</a> — TVL + 1d/7d change per Solana protocol</li>
+  <li><strong>Developer activity:</strong> <a href="https://docs.github.com/rest">GitHub API</a> — new Solana repos, stars, topics</li>
+  <li><strong>Social/news:</strong> RSS (Cointelegraph Solana tag, Decrypt, Solana Foundation)</li>
+</ul>
+
+<h2>How signals are detected</h2>
+<ol>
+  <li>Collect public data into text blobs per source</li>
+  <li>Tokenize and match against a curated Solana domain lexicon (25+ categories)</li>
+  <li>Score = keyword frequency × source weight (onchain 2.0, dev 1.5, news 1.0)</li>
+  <li>Bigram extraction surfaces novel phrase-level signals</li>
+</ol>
+
+<h2>Latest report</h2>
+<p><a href="report.html">View the fortnightly report</a> (regenerated on schedule)</p>
+
+<h2>Run it yourself</h2>
+<pre>git clone https://github.com/chen1246/solana-narrative-detector
+cd solana-narrative-detector
+python3 detector.py --report report.md   # no API keys required</pre>
+<p>Python 3.8+ stdlib only.</p>
+
+<hr>
+<p><em>Open source (MIT) — <a href="https://github.com/chen1246/solana-narrative-detector">github.com/chen1246/solana-narrative-detector</a> · Built for the Superteam Earn agent bounty.</em></p>
+</body>
+</html>
