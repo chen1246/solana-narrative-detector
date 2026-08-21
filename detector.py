@@ -120,7 +120,7 @@ def collect_defillama() -> list[str]:
         tvl = p.get("tvl") or 0
         change = p.get("change_1d") or 0
         week = p.get("change_7d") or 0
-        texts.append(f"{name} {name} chain solana tvl {tvl} change_1d {change} change_7d {week}")
+        texts.append(f"{name} chain solana tvl {tvl} change_1d {change} change_7d {week}")
     return texts
 
 

@@ -35,10 +35,12 @@ Requires Python 3.8+ (stdlib only — no pip install).
 
 ## Sample output
 
-See [`report.md`](report.md) — a real run on 2026-08-21 (436 Solana protocols,
-21 repo signals, 14 feed items) detected 11 narratives, led by:
+See [`report.md`](report.md) — a real run on 2026-08-21 (436 Solana protocol
+entries on DefiLlama, 21 repo signals, 14 feed items) detected 11 narratives,
+led by:
 
-1. **LST** (score 80) — Sanctum Validator LST +17%/7d, Binance Staked SOL +15%/7d
+1. **LST** (score 80) — Sanctum Validator LST +16.98%/7d (API `change_7d`),
+   Binance Staked SOL +15.41%/7d
 2. **DEX** (score 35.5) — Jupiter Lend +10.5%/7d, Raydium AMM +13.8%/7d
 3. **Restaking** (score 12) — Jito Restaking +17.5%/7d, Solayer +8%/7d
 4. **AI Agents** — Xona Agent listing on-chain; agent-economy repos trending
